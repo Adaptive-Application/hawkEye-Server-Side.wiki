@@ -4,7 +4,8 @@ Welcome to the hawkEye-Server-Side wiki!
 
 ### Method: Post
 
-### URL: http://<some.ip.address>:port/signup/api
+### URL: 
+http://<some.ip.address>:port/signup/api
 
 ### Body:
       {
@@ -21,9 +22,11 @@ Welcome to the hawkEye-Server-Side wiki!
 
 ## Signin Api
 
-### Method: Post
+### Method: 
+Post
 
-### URL: http://<some.ip.address>:port/signin/api
+### URL: 
+http://<some.ip.address>:port/signin/api
 
 ### Body:
        {
@@ -31,69 +34,96 @@ Welcome to the hawkEye-Server-Side wiki!
             "password": "somePasswordOf8DigitMinimum"
         }
 
-### Header: None
+### Header: 
+None
 
-### Response: {"status":"Authorized", "token": <##################312323sometoken12213###################>}
+### Response: 
+{"status":"Authorized", "token": <##################312323sometoken12213###################>}
 
 ## User Preference create Api
 
-### Method: Post
+### Method: 
+Post
 
-### URL: http://<some.ip.address>:port/preference/create/preference/api
+### URL: 
+http://<some.ip.address>:port/preference/create/preference/api
 
-### Body: Refer tags.json file
+### Body: 
+Refer tags.json file
 
-### Header: Key="Authorization" value="Token <###############some token recieved when logged in#################>"
+### Header:
+ Key="Authorization" value="Token <###############some token recieved when logged in#################>"
 
-### Response: key:"status"  value="preference created"
+### Response: 
+key:"status"  value="preference created"
 
 ## User Preference update Api
 
-### Method: Post
+### Method: 
+Post
 
-### URL: http://<some.ip.address>:port/preference/update/preference/api
+### URL: 
+http://<some.ip.address>:port/preference/update/preference/api
 
-### Body: Refer tags.json file
+### Body: 
+Refer tags.json file
 
-### Header: Key="Authorization" value="Token <###############some token recieved when logged in#################>"
+### Header: 
+Key="Authorization" value="Token <###############some token recieved when logged in#################>"
 
-### Response: key:"status"  value="preference updated"
+### Response: 
+key:"status"  value="preference updated"
 
 ## User SubPreference create Api
 
-### Method: Post
+### Method: 
+Post
 
-### URL: http://<some.ip.address>:port/preference/create/subpreference/api
+### URL: 
+http://<some.ip.address>:port/preference/create/subpreference/api
 
-### Body: Refer tags.json file
+### Body: 
+Refer tags.json file
 
-### Header: Key="Authorization" value="Token <###############some token recieved when logged in#################>"
+### Header:
+ Key="Authorization" value="Token <###############some token recieved when logged in#################>"
 
-### Response: key:"status"  value="subpreference create"
+### Response: 
+key:"status"  value="subpreference create"
 
 ## User SubPreference update Api
 
-### Method: Post
+### Method: 
+Post
 
-### URL: http://<some.ip.address>:port/preference/update/subpreference/api
+### URL: 
+http://<some.ip.address>:port/preference/update/subpreference/api
 
-### Body: Refer subtags.json file
+### Body: 
+Refer subtags.json file
 
-### Header: Key="Authorization" value="Token <###############some token recieved when logged in#################>"
+### Header:
+ Key="Authorization" value="Token <###############some token recieved when logged in#################>"
 
-### Response: key:"status"  value="subpreference updated"
+### Response: 
+key:"status"  value="subpreference updated"
 
 ## Trending News Fetch Api
 
-### Method: Get
+### Method: 
+Get
 
-### URL: http://<some.ip.address>:port/trendingnews/api
+### URL: 
+http://<some.ip.address>:port/trendingnews/api
 
-### Body: None
+### Body: 
+None
 
-### Header: Key="Authorization" value="Token <###############some token recieved when logged in#################>"
+### Header: 
+Key="Authorization" value="Token <###############some token recieved when logged in#################>"
 
-### Response: refer trendingNewsApiResponse.json
+### Response: 
+refer trendingNewsApiResponse.json
 
 
 
