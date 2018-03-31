@@ -2,7 +2,8 @@ Welcome to the hawkEye-Server-Side wiki!
 # Hawkeye News API Guide
 ## Signup Api
 
-### Method: Post
+### Method: 
+Post
 
 ### URL: 
 http://<some.ip.address>:port/signup/api
@@ -16,9 +17,11 @@ http://<some.ip.address>:port/signup/api
             "password": "somePasswordOf8DigitMinimum"<-------min 8 digit long password-------->
         }
 
-### Header: None
+### Header: 
+None
 
-### Response: same as Body
+### Response: 
+same as Body
 
 ## Signin Api
 
