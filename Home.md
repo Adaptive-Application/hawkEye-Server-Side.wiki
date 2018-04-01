@@ -1,5 +1,21 @@
 Welcome to the hawkEye-Server-Side wiki!
 # Hawkeye News API Guide
+
+## Trending News Fetch Api
+
+### Method: 
+Get
+
+### URL: 
+http://<some.ip.address>:port/trendingnews/api
+
+### Body: 
+None
+
+### Response: 
+refer trendingNewsApiResponse.json
+
+
 ## Signup Api
 
 ### Method: 
@@ -110,24 +126,6 @@ Refer subtags.json file
 
 ### Response: 
 key:"status"  value="subpreference updated"
-
-## Trending News Fetch Api
-
-### Method: 
-Get
-
-### URL: 
-http://<some.ip.address>:port/trendingnews/api
-
-### Body: 
-None
-
-### Header: 
-Key="Authorization" value="Token <###############some token recieved when logged in#################>"
-
-### Response: 
-refer trendingNewsApiResponse.json
-
 
 
 
